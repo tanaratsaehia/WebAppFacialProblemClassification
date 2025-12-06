@@ -1,0 +1,11 @@
+1.Downloads conda follow by this tutorial
+    https://docs.conda.io/projects/conda/en/stable/user-guide/install/windows.html
+
+1.Create conda ENV this project using python 3.10
+    conda create -n facial_problem python=3.10 -y
+    conda activate facial_problem
+    pip install -r requirements.txt
+
+2.Run Web Application
+    streamlit run webapp/main.py
+
